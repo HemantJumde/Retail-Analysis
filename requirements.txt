@@ -1,0 +1,58 @@
+# requirements.txt
+# E-Commerce Analytics Project Dependencies
+
+# Data Processing & Analysis
+pandas==1.5.3
+numpy==1.24.3
+scipy==1.11.2
+
+# Machine Learning
+scikit-learn==1.2.2
+scikit-learn-extra==0.3.0
+
+# Data Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.14.0
+
+# Dashboard & Web
+streamlit==1.25.0
+streamlit-option-menu==0.3.2
+
+# Time Series & Forecasting
+statsmodels==0.14.0
+prophet==1.1.4
+
+# Deep Learning (Optional)
+tensorflow==2.12.0
+torch==2.0.1
+
+# Database & File Handling
+sqlalchemy==2.0.19
+openpyxl==3.1.2
+python-dotenv==1.0.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+tqdm==4.65.0
+
+# Jupyter & Development
+jupyter==1.0.0
+notebook==7.1.0
+ipython==8.14.0
+jupyterlab==4.0.0
+
+# Code Quality
+black==23.7.0
+pylint==2.17.5
+flake8==6.0.0
+
+# API & Web
+requests==2.31.0
+fastapi==0.100.0
+uvicorn==0.23.1
+
+# Deployment
+gunicorn==21.2.0
+heroku-cli==7.0.15
